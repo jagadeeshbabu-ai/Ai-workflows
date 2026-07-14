@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agent Framework Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+    <div class="filters">
+
+    <button class="filter-btn active" data-category="All">
+        All
+    </button>
+
+    <button class="filter-btn" data-category="LLM Framework">
+        LLM
+    </button>
+
+    <button class="filter-btn" data-category="Multi Agent">
+        Multi Agent
+    </button>
+
+    <button class="filter-btn" data-category="RAG">
+        RAG
+    </button>
+
+    <button class="filter-btn" data-category="Enterprise">
+        Enterprise
+    </button>
+
+    <button class="filter-btn" data-category="Microsoft">
+        Microsoft
+    </button>
+
+    <button class="filter-btn" data-category="OpenAI">
+        OpenAI
+    </button>
+
+</div>
+<section class="stats">
+
+    <div class="stat-card">
+        <i class="fa-solid fa-layer-group"></i>
+        <h2 id="totalFrameworks">0</h2>
+        <p>Total Frameworks</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-code"></i>
+        <h2 id="totalCategories">0</h2>
+        <p>Categories</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-solid fa-globe"></i>
+        <h2>100%</h2>
+        <p>Official Links</p>
+    </div>
+
+    <div class="stat-card">
+        <i class="fa-brands fa-github"></i>
+        <h2>10</h2>
+        <p>GitHub Repositories</p>
+    </div>
+
+</section>
+
+<h1>
+🤖 AI Agent Framework Explorer
+</h1>
+
+<input
+type="text"
+id="search"
+
+placeholder="Search Framework...">
+
+</header>
+
+<section id="framework-container">
+
+</section>
+
+<script src="frameworks.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
